@@ -1,0 +1,268 @@
+{
+ "experiment": "sample_transfer",
+ "dataset": "matsim_stuttgart_10pct",
+ "orders": [
+  1,
+  2,
+  3,
+  5,
+  10
+ ],
+ "definition": "order-k networks built from a random sample of the trips; the OD demand of the other trips routed over them (OD-weighted first-order betweenness); scored against the node usage of the other trips. fraction 1.0: networks and scores from all trips.",
+ "runs": [
+  {
+   "fraction": 1.0,
+   "split": "trips",
+   "seed": null,
+   "sample_paths": 325380,
+   "scored_paths": 325380,
+   "demand_pairs": 272067,
+   "demand_trips": 325374.0,
+   "round_trips_excluded": 6,
+   "per_order": {
+    "1": {
+     "layer_nodes": 164738,
+     "layer_edges": 317162,
+     "non_attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.6613593992963751,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.01010184567708856,
+       "n_compared": 164738,
+       "n_nonzero_scores": 142311,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.6926474152356303,
+       "wape": 0.6110709166147953,
+       "wape_scaled": 0.6770689434593856,
+       "within_20_nodes": 0.24365494690216624,
+       "within_20_volume": 0.17400881920293282,
+       "top5_overlap": 0.5865537970801129,
+       "top5_size": 8151,
+       "mass_ratio": 0.7893397011487792
+      }
+     },
+     "attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.6380907775598621,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.07244602736296928,
+       "n_compared": 164738,
+       "n_nonzero_scores": 141709,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.6685222194627863,
+       "wape": 0.8722151241579211,
+       "wape_scaled": 0.821507553429104,
+       "within_20_nodes": 0.2128146453089245,
+       "within_20_volume": 0.14260916893875705,
+       "top5_overlap": 0.5632437737700896,
+       "top5_size": 8151,
+       "mass_ratio": 1.1006013054192016
+      }
+     }
+    },
+    "2": {
+     "layer_nodes": 317162,
+     "layer_edges": 434418,
+     "non_attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.6956017839855785,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.006593987034344985,
+       "n_compared": 164738,
+       "n_nonzero_scores": 143812,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.7295037614868607,
+       "wape": 0.5912812691737601,
+       "wape_scaled": 0.6522087981077768,
+       "within_20_nodes": 0.2775013650223005,
+       "within_20_volume": 0.18628756189157167,
+       "top5_overlap": 0.5956324377377009,
+       "top5_size": 8151,
+       "mass_ratio": 0.7976780812058305
+      }
+     },
+     "attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.785789542068323,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.01793870942585596,
+       "n_compared": 164738,
+       "n_nonzero_scores": 143386,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.8222012378218503,
+       "wape": 0.2845680132262491,
+       "wape_scaled": 0.2887281957035002,
+       "within_20_nodes": 0.37276458426635417,
+       "within_20_volume": 0.437585272595481,
+       "top5_overlap": 0.8437001594896332,
+       "top5_size": 8151,
+       "mass_ratio": 0.979346506772831
+      }
+     }
+    },
+    "3": {
+     "layer_nodes": 434418,
+     "layer_edges": 506977,
+     "non_attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.7186734704138517,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.006847271994905305,
+       "n_compared": 164738,
+       "n_nonzero_scores": 144667,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.7549424809689943,
+       "wape": 0.5711760149931531,
+       "wape_scaled": 0.6285829473479793,
+       "within_20_nodes": 0.30110244722425017,
+       "within_20_volume": 0.20164565781594831,
+       "top5_overlap": 0.6013986013986014,
+       "top5_size": 8151,
+       "mass_ratio": 0.8055822571071489
+      }
+     },
+     "attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.8025182547761344,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.017350842468446592,
+       "n_compared": 164738,
+       "n_nonzero_scores": 144838,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.8400845398867464,
+       "wape": 0.258699909868581,
+       "wape_scaled": 0.2635565267236774,
+       "within_20_nodes": 0.4180219753253048,
+       "within_20_volume": 0.48651954082905957,
+       "top5_overlap": 0.8565820144767513,
+       "top5_size": 8151,
+       "mass_ratio": 0.9734397744859795
+      }
+     }
+    },
+    "5": {
+     "layer_nodes": 573855,
+     "layer_edges": 637027,
+     "non_attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.7411137898912595,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.00598813503807078,
+       "n_compared": 164738,
+       "n_nonzero_scores": 145542,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.7784281987359452,
+       "wape": 0.5462847067598726,
+       "wape_scaled": 0.5972846433080364,
+       "within_20_nodes": 0.3220961834589972,
+       "within_20_volume": 0.215776824933626,
+       "top5_overlap": 0.6120721383879278,
+       "top5_size": 8151,
+       "mass_ratio": 0.8238584508727612
+      }
+     },
+     "attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.8110635517217681,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.005513611539943049,
+       "n_compared": 164738,
+       "n_nonzero_scores": 145825,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.8495475050917285,
+       "wape": 0.24963677105936277,
+       "wape_scaled": 0.2528621311563444,
+       "within_20_nodes": 0.44447580076195853,
+       "within_20_volume": 0.5169642743066823,
+       "top5_overlap": 0.8560912771439088,
+       "top5_size": 8151,
+       "mass_ratio": 0.9792386374896473
+      }
+     }
+    },
+    "10": {
+     "layer_nodes": 866327,
+     "layer_edges": 919724,
+     "non_attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.7698009278632606,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.033218502456874494,
+       "n_compared": 164738,
+       "n_nonzero_scores": 146492,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.8096977882206878,
+       "wape": 0.5509398338614986,
+       "wape_scaled": 0.5808625670630521,
+       "within_20_nodes": 0.3565622296795725,
+       "within_20_volume": 0.21409833147222088,
+       "top5_overlap": 0.6177156177156177,
+       "top5_size": 8151,
+       "mass_ratio": 0.8871581571372229
+      }
+     },
+     "attributed": {
+      "n_od_pairs": 272067,
+      "n_trips": 325374.0,
+      "visits": {
+       "kendall_tau": 0.8263839117202962,
+       "kendall_pvalue": 0.0,
+       "kl_divergence": 0.010874699638342374,
+       "n_compared": 164738,
+       "n_nonzero_scores": 147137,
+       "n_nonzero_ground_truth": 164738
+      },
+      "through": {
+       "kendall_tau": 0.8685426629438929,
+       "wape": 0.27858428547824426,
+       "wape_scaled": 0.276458253826336,
+       "within_20_nodes": 0.5034815737326764,
+       "within_20_volume": 0.5853898838955426,
+       "top5_overlap": 0.8245614035087719,
+       "top5_size": 8151,
+       "mass_ratio": 1.0350338478294259
+      }
+     }
+    }
+   },
+   "seconds": 7485.9
+  }
+ ],
+ "seconds": 7485.9
+}

@@ -1,0 +1,413 @@
+{
+  "experiment": "order",
+  "dataset": "matsim_kelheim_25pct",
+  "written_at": "2026-11-13T19:04:04+00:00",
+  "git": {
+    "commit": "b8fe69e73ab39f94cd00663cf0b876b428d8f458",
+    "branch": "cluster",
+    "dirty": true
+  },
+  "environment": {
+    "host": "workstation",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.10.16",
+    "gpu_available": true,
+    "gpus": [
+      "NVIDIA RTX A2000 12GB, 12282 MiB"
+    ],
+    "numpy_version": "1.26.4",
+    "scipy_version": "1.14.0",
+    "networkx_version": "3.3",
+    "pandas_version": "2.2.2",
+    "torch_version": "2.5.1",
+    "pathpyG_version": "0.2.0",
+    "torch_cuda_available": false
+  },
+  "dataset_config": {
+    "name": "matsim_kelheim_25pct",
+    "path_file": "matsim/kelheim-25pct-300it/node_kelheim-25pct-300it_trip_ngrams.ngram",
+    "label": "Kelheim",
+    "source": "simulation",
+    "city": "Kelheim",
+    "citation": "MATSim Open Kelheim scenario, 25% population sample, run \"kelheim-25pct-300it\": 300 iterations with queue traffic dynamics (a converged MATSim equilibrium); node-level trip paths extracted from the simulation event stream with scripts/matsim/extract_trip_ngrams.py.",
+    "delimiter": ",",
+    "min_length": 2,
+    "max_paths": null,
+    "network_file": "matsim/kelheim-25pct-300it/kelheim-25pct-300it.output_network.xml.gz",
+    "network_format": "matsim",
+    "overrides": {
+      "describe_sources": 300,
+      "bc_sources_large": 128
+    }
+  },
+  "experiment_config": {
+    "max_order": 10,
+    "min_order": 1,
+    "significance_threshold": 0.01,
+    "bc_sources": null,
+    "bc_exact_max_work": 6000000000.0,
+    "bc_sources_large": 128,
+    "bc_max_layer_nodes_cpu": 2000000,
+    "bc_workers": null,
+    "bc_fo_exact_max_work": Infinity,
+    "bc_fo_sources_large": 8192,
+    "bc_fo_shard": null,
+    "bc_fo_shard_dir": null,
+    "bc_uniform_sources": true,
+    "bc_convergence_sources": "32,64,128,256,512,1024",
+    "bc_backend": "auto",
+    "pagerank_alpha": 0.85,
+    "pagerank_tol": 1e-10,
+    "pagerank_max_iter": 1000,
+    "train_ratio": 0.5,
+    "max_eval_positions": null,
+    "kl_bins": 50,
+    "bc_projection": "same_order",
+    "pagerank_projection": "first_order",
+    "exclude_endpoints": false,
+    "describe_sources": 300,
+    "describe_exact_max_nodes": 5000,
+    "seed": 42
+  },
+  "results": {
+    "inputs": {
+      "path_file": "data/matsim_kelheim_25pct/node_kelheim-25pct-300it_trip_ngrams.ngram",
+      "n_paths": 105734,
+      "n_skipped_lines": 0,
+      "truncated": false,
+      "n_distinct_nodes": 108292,
+      "n_tokens": 7390027,
+      "length_min": 2,
+      "length_p10": 12.0,
+      "length_median": 47.0,
+      "length_mean": 69.89262678041122,
+      "length_p90": 143.0,
+      "length_max": 2112,
+      "length_std": 89.13791567123825
+    },
+    "layer_growth": {
+      "1": {
+        "n_nodes": 108292,
+        "n_edges": 160062,
+        "mean_out_degree": 1.4780593210948176
+      },
+      "2": {
+        "n_nodes": 160062,
+        "n_edges": 199265,
+        "mean_out_degree": 1.2449238420112207
+      },
+      "3": {
+        "n_nodes": 199265,
+        "n_edges": 220846,
+        "mean_out_degree": 1.1083030135748877
+      },
+      "4": {
+        "n_nodes": 220846,
+        "n_edges": 240308,
+        "mean_out_degree": 1.0881247566177337
+      },
+      "5": {
+        "n_nodes": 240308,
+        "n_edges": 258221,
+        "mean_out_degree": 1.0745418379745992
+      },
+      "6": {
+        "n_nodes": 258221,
+        "n_edges": 275132,
+        "mean_out_degree": 1.065490413250665
+      },
+      "7": {
+        "n_nodes": 275132,
+        "n_edges": 291152,
+        "mean_out_degree": 1.0582265966881352
+      },
+      "8": {
+        "n_nodes": 291152,
+        "n_edges": 306503,
+        "mean_out_degree": 1.0527250370940264
+      },
+      "9": {
+        "n_nodes": 306503,
+        "n_edges": 321273,
+        "mean_out_degree": 1.0481887616108163
+      },
+      "10": {
+        "n_nodes": 321273,
+        "n_edges": 335752,
+        "mean_out_degree": 1.0450675904915756
+      }
+    },
+    "information_criteria": {
+      "per_order": {
+        "1": {
+          "log_likelihood": -3712618.1173401154,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 46491,
+          "aic": 7518218.234680231,
+          "bic": 8153566.183831173,
+          "cross_entropy_in_sample": 0.5834515182285067
+        },
+        "2": {
+          "log_likelihood": -790226.7995634003,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 26024,
+          "aic": 1632501.5991268007,
+          "bic": 1988146.6708332412,
+          "cross_entropy_in_sample": 0.1241870322715666
+        },
+        "3": {
+          "log_likelihood": -744584.1455998814,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 28032,
+          "aic": 1545232.2911997628,
+          "bic": 1928318.7748331376,
+          "cross_entropy_in_sample": 0.11701412223629677
+        },
+        "4": {
+          "log_likelihood": -722081.8298902453,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 29989,
+          "aic": 1504141.6597804907,
+          "bic": 1913972.587209189,
+          "cross_entropy_in_sample": 0.11347780100704777
+        },
+        "5": {
+          "log_likelihood": -704100.5963567263,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 31968,
+          "aic": 1472137.1927134525,
+          "bic": 1909013.2168569928,
+          "cross_entropy_in_sample": 0.11065198438029775
+        },
+        "6": {
+          "log_likelihood": -690502.590387179,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 33904,
+          "aic": 1448813.180774358,
+          "bic": 1912146.6618355,
+          "cross_entropy_in_sample": 0.10851500799946365
+        },
+        "7": {
+          "log_likelihood": -679272.5769505877,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 35790,
+          "aic": 1430125.1539011754,
+          "bic": 1919232.789790105,
+          "cross_entropy_in_sample": 0.10675017030751163
+        },
+        "8": {
+          "log_likelihood": -667752.8818079457,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 37953,
+          "aic": 1411411.7636158913,
+          "bic": 1930079.047910179,
+          "cross_entropy_in_sample": 0.10493980807577222
+        },
+        "9": {
+          "log_likelihood": -655422.8151854886,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 40131,
+          "aic": 1391107.630370977,
+          "bic": 1939539.5536975667,
+          "cross_entropy_in_sample": 0.10300209300156864
+        },
+        "10": {
+          "log_likelihood": -642579.3196577389,
+          "n_observations": 6363199,
+          "degrees_of_freedom": 42783,
+          "aic": 1370724.6393154778,
+          "bic": 1955398.905485807,
+          "cross_entropy_in_sample": 0.10098369069672956
+        }
+      },
+      "best_order_aic": 10,
+      "best_order_bic": 5,
+      "evaluation_offset": 10
+    },
+    "likelihood_ratio": {
+      "estimated_order": 2,
+      "significance_threshold": 0.01,
+      "likelihood_ratio_tests": {
+        "2": {
+          "accepted": true,
+          "p_value": 0.0,
+          "lr_statistic": 6582273.390625,
+          "dof": 181676,
+          "critical_value": 183081.23251195936
+        },
+        "3": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 178771.40625,
+          "dof": 537981,
+          "critical_value": 540397.0286714507
+        },
+        "4": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 71377.16015625,
+          "dof": 2023592,
+          "critical_value": 2028274.9979547712
+        },
+        "5": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 55842.69140625,
+          "dof": 12279105,
+          "critical_value": 12290636.4467179
+        },
+        "6": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 42663.884765625,
+          "dof": 110274938,
+          "critical_value": 110309489.35141139
+        },
+        "7": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 35461.806640625,
+          "dof": 1150724580,
+          "critical_value": 1150836185.8081188
+        },
+        "8": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 33653.6875,
+          "dof": 12550306550,
+          "critical_value": 12550675120.25974
+        },
+        "9": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 32382.03125,
+          "dof": 138344070449,
+          "critical_value": 138345294137.77057
+        },
+        "10": {
+          "accepted": false,
+          "p_value": 1.0,
+          "lr_statistic": 27073.96484375,
+          "dof": 1530084375520,
+          "critical_value": 1530088445081.9126
+        }
+      },
+      "multi_order_criteria": {
+        "per_order": {
+          "1": {
+            "log_likelihood": -5585312.75,
+            "dof": 160447,
+            "aic": 11491519.5,
+            "bic": 13708197.803390669
+          },
+          "2": {
+            "log_likelihood": -2294176.0546875,
+            "dof": 342123,
+            "aic": 5272598.109375,
+            "bic": 9999246.979038663
+          },
+          "3": {
+            "log_likelihood": -2204790.3515625,
+            "dof": 880104,
+            "aic": 6169788.703125,
+            "bic": 18328990.44281064
+          },
+          "4": {
+            "log_likelihood": -2169101.771484375,
+            "dof": 2903696,
+            "aic": 10145595.54296875,
+            "bic": 50262019.80046358
+          },
+          "5": {
+            "log_likelihood": -2141180.42578125,
+            "dof": 15182801,
+            "aic": 34647962.8515625,
+            "bic": 244408105.21257988
+          },
+          "6": {
+            "log_likelihood": -2119848.4833984375,
+            "dof": 125457739,
+            "aic": 255155174.96679688,
+            "bic": 1988434376.4087021
+          },
+          "7": {
+            "log_likelihood": -2102117.580078125,
+            "dof": 1276182319,
+            "aic": 2556568873.1601562,
+            "bic": 20187846850.922844
+          },
+          "8": {
+            "log_likelihood": -2085290.736328125,
+            "dof": 13826488869,
+            "aic": 27657148319.472656,
+            "bic": 218678967910.89468
+          },
+          "9": {
+            "log_likelihood": -2069099.720703125,
+            "dof": 152170559318,
+            "aic": 304345256835.4414,
+            "bic": 2406679219172.122
+          },
+          "10": {
+            "log_likelihood": -2055562.73828125,
+            "dof": 1682254934838,
+            "aic": 3364513980801.4766,
+            "bic": 26605945823262.094
+          }
+        },
+        "n_observations": 7390027,
+        "best_order_aic": 2,
+        "best_order_bic": 2
+      },
+      "pathpyg_layer_sizes": {
+        "1": {
+          "n_nodes": 108292,
+          "n_edges": 160062
+        },
+        "2": {
+          "n_nodes": 160062,
+          "n_edges": 199265
+        },
+        "3": {
+          "n_nodes": 199265,
+          "n_edges": 220846
+        },
+        "4": {
+          "n_nodes": 220846,
+          "n_edges": 240308
+        },
+        "5": {
+          "n_nodes": 240308,
+          "n_edges": 258221
+        },
+        "6": {
+          "n_nodes": 258221,
+          "n_edges": 275132
+        },
+        "7": {
+          "n_nodes": 275132,
+          "n_edges": 291152
+        },
+        "8": {
+          "n_nodes": 291152,
+          "n_edges": 306503
+        },
+        "9": {
+          "n_nodes": 306503,
+          "n_edges": 321273
+        },
+        "10": {
+          "n_nodes": 321273,
+          "n_edges": 335752
+        }
+      },
+      "n_paths_used": 105734,
+      "subsampled": false
+    },
+    "timings": {
+      "layers_seconds": 156.88379906211048,
+      "information_criteria_seconds": 59.609732834622264,
+      "likelihood_ratio_seconds": 163.11097035370767
+    }
+  }
+}

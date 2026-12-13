@@ -1,0 +1,167 @@
+{
+  "experiment": "bc_convergence",
+  "dataset": "jinan",
+  "written_at": "2026-09-17T23:37:51+00:00",
+  "git": {
+    "commit": "0bcc1240489ec97d2859bf5a9610036d37f169fe",
+    "branch": "main",
+    "dirty": true
+  },
+  "environment": {
+    "host": "workstation",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.10.16",
+    "gpu_available": false,
+    "gpus": [],
+    "numpy_version": "1.26.4",
+    "scipy_version": "1.14.0",
+    "networkx_version": "3.3",
+    "pandas_version": "2.2.2",
+    "torch_version": "2.5.1",
+    "pathpyG_version": "0.2.0",
+    "torch_cuda_available": false
+  },
+  "dataset_config": {
+    "name": "jinan",
+    "path_file": "data/jinan/traj_jinan.ngram",
+    "label": "Jinan",
+    "source": "empirical",
+    "city": "Jinan",
+    "citation": "Chen, R. (2023). City-scale vehicle trajectory data from traffic camera videos, Jinan. figshare. https://doi.org/10.6084/m9.figshare.23282780",
+    "delimiter": ",",
+    "min_length": 2,
+    "max_paths": null,
+    "network_file": "data/jinan/edge_jinan.csv",
+    "network_format": "edge_csv",
+    "overrides": {}
+  },
+  "experiment_config": {
+    "max_order": 5,
+    "significance_threshold": 0.01,
+    "bc_sources": null,
+    "bc_exact_max_work": 150000000.0,
+    "bc_sources_large": 256,
+    "bc_max_layer_nodes_cpu": 2000000,
+    "bc_uniform_sources": true,
+    "bc_convergence_sources": "32,64,128,256,512,1024",
+    "bc_backend": "auto",
+    "pagerank_alpha": 0.85,
+    "pagerank_tol": 1e-10,
+    "pagerank_max_iter": 1000,
+    "train_ratio": 0.5,
+    "max_eval_positions": 1000000,
+    "kl_bins": 50,
+    "bc_projection": "same_order",
+    "pagerank_projection": "first_order",
+    "exclude_endpoints": false,
+    "describe_sources": 500,
+    "describe_exact_max_nodes": 5000,
+    "seed": 42
+  },
+  "results": {
+    "inputs": {
+      "path_file": "data/jinan/traj_jinan.ngram",
+      "n_paths": 1073319,
+      "n_skipped_lines": 0,
+      "truncated": false,
+      "n_distinct_nodes": 5843,
+      "n_tokens": 10421412,
+      "length_min": 2,
+      "length_p10": 3.0,
+      "length_median": 8.0,
+      "length_mean": 9.709519723400033,
+      "length_p90": 20.0,
+      "length_max": 27,
+      "length_std": 6.530294373934741
+    },
+    "order": 3,
+    "layer_nodes": 25042,
+    "layer_edges": 41803,
+    "exact_reference_available": false,
+    "rungs": [
+      {
+        "n_sources": 32,
+        "exact": false,
+        "runtime_seconds": 3.8069915589876473,
+        "vs_ground_truth": {
+          "kendall_tau": 0.5123790040843317,
+          "kendall_pvalue": 0.0,
+          "kl_divergence": 0.10449922009387305,
+          "n_compared": 25042,
+          "n_nonzero_scores": 18424,
+          "n_nonzero_ground_truth": 25042
+        }
+      },
+      {
+        "n_sources": 64,
+        "exact": false,
+        "runtime_seconds": 8.103438291000202,
+        "vs_ground_truth": {
+          "kendall_tau": 0.5248120721006805,
+          "kendall_pvalue": 0.0,
+          "kl_divergence": 0.09363827889123293,
+          "n_compared": 25042,
+          "n_nonzero_scores": 18878,
+          "n_nonzero_ground_truth": 25042
+        },
+        "tau_vs_previous_rung": 0.9307307425931375
+      },
+      {
+        "n_sources": 128,
+        "exact": false,
+        "runtime_seconds": 16.76979997905437,
+        "vs_ground_truth": {
+          "kendall_tau": 0.5325446854522542,
+          "kendall_pvalue": 0.0,
+          "kl_divergence": 0.06277716685298561,
+          "n_compared": 25042,
+          "n_nonzero_scores": 19239,
+          "n_nonzero_ground_truth": 25042
+        },
+        "tau_vs_previous_rung": 0.9413648389556761
+      },
+      {
+        "n_sources": 256,
+        "exact": false,
+        "runtime_seconds": 32.7724142660154,
+        "vs_ground_truth": {
+          "kendall_tau": 0.5408744678094629,
+          "kendall_pvalue": 0.0,
+          "kl_divergence": 0.06945732203013712,
+          "n_compared": 25042,
+          "n_nonzero_scores": 19665,
+          "n_nonzero_ground_truth": 25042
+        },
+        "tau_vs_previous_rung": 0.932109820895805
+      },
+      {
+        "n_sources": 512,
+        "exact": false,
+        "runtime_seconds": 67.00184340204578,
+        "vs_ground_truth": {
+          "kendall_tau": 0.5443295710948742,
+          "kendall_pvalue": 0.0,
+          "kl_divergence": 0.0585904702277465,
+          "n_compared": 25042,
+          "n_nonzero_scores": 20078,
+          "n_nonzero_ground_truth": 25042
+        },
+        "tau_vs_previous_rung": 0.9300159390220566
+      },
+      {
+        "n_sources": 1024,
+        "exact": false,
+        "runtime_seconds": 134.77429956500418,
+        "vs_ground_truth": {
+          "kendall_tau": 0.5507630301102681,
+          "kendall_pvalue": 0.0,
+          "kl_divergence": 0.056759420543426226,
+          "n_compared": 25042,
+          "n_nonzero_scores": 20410,
+          "n_nonzero_ground_truth": 25042
+        },
+        "tau_vs_previous_rung": 0.9275352163657767
+      }
+    ]
+  }
+}

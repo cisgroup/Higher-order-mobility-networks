@@ -1,0 +1,382 @@
+{
+ "dataset": "matsim_berlin_10pct",
+ "max_order": 10,
+ "alpha": 0.01,
+ "runs": [
+  {
+   "selected_order": 2,
+   "tests": {
+    "2": {
+     "accepted": true,
+     "p_value": 0.0,
+     "lr_statistic": 4212242.625,
+     "dof": 322309,
+     "critical_value": 324179.72140209255
+    },
+    "3": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 171134.0,
+     "dof": 942529,
+     "critical_value": 945725.9564443236
+    },
+    "4": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 93143.83984375,
+     "dof": 2717602,
+     "critical_value": 2723028.4777795784
+    },
+    "5": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 71079.00390625,
+     "dof": 8092489,
+     "critical_value": 8101850.9684770275
+    },
+    "6": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 58478.810546875,
+     "dof": 26260695,
+     "critical_value": 26277557.366405632
+    },
+    "7": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 50521.39453125,
+     "dof": 94894579,
+     "critical_value": 94926630.6367956
+    },
+    "8": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 44836.802734375,
+     "dof": 390275700,
+     "critical_value": 390340697.2623449
+    },
+    "9": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 40350.626953125,
+     "dof": 1804411702,
+     "critical_value": 1804551456.7615762
+    },
+    "10": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 36703.78125,
+     "dof": 9161473240,
+     "critical_value": 9161788142.69041
+    }
+   },
+   "n_transitions": 4747175,
+   "n_nodes": 82713,
+   "fraction": 0.1,
+   "seed": 1,
+   "n_paths": 93524,
+   "transitions_per_node": 57.39333599313288,
+   "seconds": 141.66244680806994
+  },
+  {
+   "selected_order": 2,
+   "tests": {
+    "2": {
+     "accepted": true,
+     "p_value": 0.0,
+     "lr_statistic": 10521253.15625,
+     "dof": 396344,
+     "critical_value": 398418.1587448187
+    },
+    "3": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 405251.90625,
+     "dof": 1196578,
+     "critical_value": 1200179.761307894
+    },
+    "4": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 213725.0390625,
+     "dof": 3574746,
+     "critical_value": 3580969.2542798254
+    },
+    "5": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 161117.625,
+     "dof": 11036167,
+     "critical_value": 11047099.40325996
+    },
+    "6": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 129595.625,
+     "dof": 37029638,
+     "critical_value": 37049660.95578447
+    },
+    "7": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 113236.0703125,
+     "dof": 137718035,
+     "critical_value": 137756646.6311065
+    },
+    "8": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 100907.43359375,
+     "dof": 579685017,
+     "critical_value": 579764230.977291
+    },
+    "9": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 90916.23828125,
+     "dof": 2733211747,
+     "critical_value": 2733383749.0891185
+    },
+    "10": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 82734.22265625,
+     "dof": 14130881250,
+     "critical_value": 14131272340.751204
+    }
+   },
+   "n_transitions": 11896581,
+   "n_nodes": 89625,
+   "fraction": 0.25,
+   "seed": 1,
+   "n_paths": 233811,
+   "transitions_per_node": 132.73730543933056,
+   "seconds": 275.44676011428237
+  },
+  {
+   "selected_order": 2,
+   "tests": {
+    "2": {
+     "accepted": true,
+     "p_value": 0.0,
+     "lr_statistic": 20971199.125,
+     "dof": 441652,
+     "critical_value": 443841.34151982464
+    },
+    "3": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 775181.8125,
+     "dof": 1357794,
+     "critical_value": 1361630.5392676038
+    },
+    "4": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 397385.71875,
+     "dof": 4141437,
+     "critical_value": 4148135.166260073
+    },
+    "5": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 293964.3125,
+     "dof": 13056632,
+     "critical_value": 13068522.843773799
+    },
+    "6": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 234756.375,
+     "dof": 44644163,
+     "critical_value": 44666148.183922134
+    },
+    "7": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 202872.546875,
+     "dof": 168439702,
+     "critical_value": 168482403.369437
+    },
+    "8": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 178997.953125,
+     "dof": 714977784,
+     "critical_value": 715065757.2122254
+    },
+    "9": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 162665.0546875,
+     "dof": 3382434405,
+     "critical_value": 3382625747.3147273
+    },
+    "10": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 148862.234375,
+     "dof": 17497352367,
+     "critical_value": 17497787556.852444
+    }
+   },
+   "n_transitions": 23822234,
+   "n_nodes": 93067,
+   "fraction": 0.5,
+   "seed": 1,
+   "n_paths": 467622,
+   "transitions_per_node": 255.96864624410372,
+   "seconds": 483.2398093845695
+  },
+  {
+   "selected_order": 2,
+   "tests": {
+    "2": {
+     "accepted": true,
+     "p_value": 0.0,
+     "lr_statistic": 31422118.0,
+     "dof": 463582,
+     "critical_value": 465824.9662121718
+    },
+    "3": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 1135085.125,
+     "dof": 1437922,
+     "critical_value": 1441870.0346985122
+    },
+    "4": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 570511.8125,
+     "dof": 4437161,
+     "critical_value": 4444094.084977161
+    },
+    "5": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 418027.53125,
+     "dof": 14204822,
+     "critical_value": 14217224.537717717
+    },
+    "6": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 332122.46875,
+     "dof": 49589554,
+     "critical_value": 49612724.73918057
+    },
+    "7": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 286038.15625,
+     "dof": 192393423,
+     "critical_value": 192439059.5449679
+    },
+    "8": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 249639.390625,
+     "dof": 845064074,
+     "critical_value": 845159715.819916
+    },
+    "9": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 227291.3125,
+     "dof": 4151652542,
+     "critical_value": 4151864527.5125785
+    },
+    "10": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 208507.84375,
+     "dof": 22302878653,
+     "critical_value": 22303369982.359802
+    }
+   },
+   "n_transitions": 35751551,
+   "n_nodes": 94464,
+   "fraction": 0.75,
+   "seed": 1,
+   "n_paths": 701433,
+   "transitions_per_node": 378.4674690887534,
+   "seconds": 685.1080057071522
+  },
+  {
+   "selected_order": 3,
+   "tests": {
+    "2": {
+     "accepted": true,
+     "p_value": 0.0,
+     "lr_statistic": 41861605.625,
+     "dof": 476665,
+     "critical_value": 478939.3547882447
+    },
+    "3": {
+     "accepted": true,
+     "p_value": 0.003278205043200977,
+     "lr_statistic": 1489933.75,
+     "dof": 1485244,
+     "critical_value": 1489256.4257125892
+    },
+    "4": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 738467.125,
+     "dof": 4608609,
+     "critical_value": 4615674.703389235
+    },
+    "5": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 538659.0,
+     "dof": 14837631,
+     "critical_value": 14850306.722459165
+    },
+    "6": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 425732.15625,
+     "dof": 52087888,
+     "critical_value": 52111635.16793124
+    },
+    "7": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 364216.53125,
+     "dof": 203048661,
+     "critical_value": 203095544.16986188
+    },
+    "8": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 315970.21875,
+     "dof": 894968542,
+     "critical_value": 895066967.2483631
+    },
+    "9": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 287611.625,
+     "dof": 4406160143,
+     "critical_value": 4406378529.42754
+    },
+    "10": {
+     "accepted": false,
+     "p_value": 1.0,
+     "lr_statistic": 263417.640625,
+     "dof": 23696870860,
+     "critical_value": 23697377311.28698
+    }
+   },
+   "n_transitions": 47664947,
+   "n_nodes": 95109,
+   "fraction": 1.0,
+   "seed": 0,
+   "n_paths": 935244,
+   "transitions_per_node": 501.1612675982294,
+   "seconds": 881.6570597374812
+  }
+ ]
+}
