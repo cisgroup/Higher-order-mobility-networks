@@ -1,0 +1,39 @@
+# Environment used for every experiment in this repository.
+#
+#   conda env create -f environment.yml && conda activate hon-ans
+#   pip install -e .
+#
+# GPU betweenness centrality additionally needs RAPIDS cuGraph, which is kept in a
+# separate environment because it pins its own CUDA stack:
+#
+#   conda create -n hon-ans-gpu -c rapidsai -c conda-forge -c nvidia \
+#       cugraph=25.02 cudf=25.02 python=3.10 cuda-version=12.2
+#
+# The pipeline detects which of the two it is running in (see hon_ans.backends).
+name: hon-ans
+channels:
+  - pytorch
+  - pyg
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy>=1.24
+  - pandas>=2.0
+  - scipy>=1.10
+  - networkx>=3.0
+  # The first-order betweenness engine is compiled with Numba.
+  - numba>=0.59
+  # Only to read MATSim runs written with zstd compression (Dresden).
+  - zstandard
+  - pyyaml>=6.0
+  - tqdm
+  - matplotlib
+  - seaborn
+  - pytest
+  - pip
+  - pip:
+      - torch>=2.0
+      - torch-geometric>=2.5
+      # pathpyG is not published on PyPI; it is installed from its repository at
+      # the commit every likelihood-ratio order test in this study was run with.
+      - pathpyG @ git+https://github.com/pathpy/pathpyG.git@ca53f401e966db32f72289329e5b67420f989a5e

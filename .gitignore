@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+# Trajectory and network files are obtained from their sources (see README)
+data/
+external/
+logs/
+.smoke/
+results/*/betweenness_fo_shards/
+figures/

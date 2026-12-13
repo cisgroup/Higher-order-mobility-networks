@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hon-ans"
+version = "0.1.0"
+description = "Higher-order network analysis of urban transportation systems across multiple empirical and simulated trajectory datasets"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Chen Zhang", email = "cz2687@princeton.edu"},
+    {name = "Jurgen Hackl", email = "hackl@princeton.edu"},
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "networkx>=3.0",
+    "numba>=0.59",
+    "pyyaml>=6.0",
+    "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+# Higher-order model construction and the likelihood-ratio order test.
+hon = ["pathpyG>=0.2", "torch>=2.0"]
+# GPU betweenness centrality. Installed via conda/rapids, listed here for the record.
+gpu = ["cugraph-cu12>=25.2", "cudf-cu12>=25.2"]
+viz = ["matplotlib>=3.7", "seaborn>=0.13"]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Repository = "https://github.com/cisgroup/Higher-order-mobility-networks"
+
+[project.scripts]
+hon-ans = "hon_ans.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
