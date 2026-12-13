@@ -1,0 +1,10 @@
+name: jinan
+label: Jinan
+city: Jinan
+source: empirical
+citation: >-
+  Chen, R. (2023). City-scale vehicle trajectory data from traffic camera videos, Jinan. figshare.
+  https://doi.org/10.6084/m9.figshare.23282780
+path_file: data/jinan/traj_jinan.ngram
+network_file: data/jinan/edge_jinan.csv
+network_format: edge_csv

@@ -1,0 +1,35 @@
+max_order: 10
+significance_threshold: 0.01
+
+# --- betweenness centrality ---------------------------------------------------
+bc_sources: null                # null: every source
+bc_exact_max_work: 6.0e9
+bc_sources_large: 256
+bc_max_layer_nodes_cpu: 2000000
+bc_workers: null                # null: every core
+
+# --- first-order betweenness (betweenness_fo, the paper's measure) ---------------
+bc_fo_exact_max_work: .inf      # .inf: every dataset exact
+bc_fo_sources_large: 8192
+bc_backend: auto
+
+# --- PageRank -----------------------------------------------------------------
+pagerank_alpha: 0.85
+pagerank_tol: 1.0e-10
+pagerank_max_iter: 1000
+
+# --- next-step prediction -----------------------------------------------------
+train_ratio: 0.5
+max_eval_positions: null        # null: all positions
+
+# --- evaluation ---------------------------------------------------------------
+kl_bins: 50
+bc_projection: same_order
+pagerank_projection: first_order
+exclude_endpoints: false
+
+# --- descriptive statistics ---------------------------------------------------
+describe_sources: 500
+describe_exact_max_nodes: 5000
+
+seed: 42

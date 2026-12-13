@@ -1,0 +1,13 @@
+name: sioux_falls_100pct
+label: Sioux Falls (100%)
+city: Sioux Falls
+source: simulation
+citation: >-
+  Sioux Falls ML benchmark v3.4 (Hackl, 2026): the full synthetic city, 215,543 agents (100% of the
+  population) on a 6,091-node, 15,753-link network, MATSim 2026.0 with queue dynamics at real
+  capacities, 500 iterations, seed 1001. Car legs as node paths from the benchmark's own export
+  (outputs/car_complete_trips.csv: every link of a leg, including the departure link, as in the trip
+  paths of the other MATSim datasets).
+path_file: data/sioux_falls_100pct/car_complete_trips.csv
+network_file: data/sioux_falls_100pct/siouxfalls-v2.0-network.xml.gz
+network_format: matsim

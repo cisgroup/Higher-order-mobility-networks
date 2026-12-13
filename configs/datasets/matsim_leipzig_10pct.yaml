@@ -1,0 +1,14 @@
+name: matsim_leipzig_10pct
+label: Leipzig
+city: Leipzig
+source: simulation
+citation: >-
+  MATSim Open Leipzig scenario, 10% population sample, run "leipzig-10pct-300it": 300 iterations
+  with queue traffic dynamics (a converged MATSim equilibrium); node-level trip paths extracted from
+  the simulation event stream with scripts/matsim/extract_trip_ngrams.py.
+path_file: data/matsim_leipzig_10pct/node_leipzig-10pct-300it_trip_ngrams.ngram
+network_file: data/matsim_leipzig_10pct/leipzig-10pct-300it.output_network.xml.gz
+network_format: matsim
+overrides:
+  describe_sources: 300
+  bc_sources_large: 128

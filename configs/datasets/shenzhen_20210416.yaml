@@ -1,0 +1,10 @@
+name: shenzhen_20210416
+label: Shenzhen (2021-04-16)
+city: Shenzhen
+source: empirical
+citation: >-
+  Yu, F. (2023). City-scale vehicle trajectory data from traffic camera videos, Shenzhen 20210416.
+  figshare. https://doi.org/10.6084/m9.figshare.c.6676199
+path_file: data/shenzhen_20210416/traj_shenzhen_20210416.ngram
+network_file: data/shenzhen_20210416/edge_shenzhen.csv
+network_format: edge_csv
