@@ -136,7 +136,8 @@ use `attributed` and `non_attributed` for the two network variants and `corpus` 
 
 ## License
 
-Code: MIT, see `LICENSE`. Result files in `results/`: CC BY 4.0.
+Code: MIT, see `LICENSE`. Result files in `results/`: Creative Commons Attribution 4.0 International
+(CC BY 4.0), see `results/LICENSE`.
 
 ## Citation
 
