@@ -229,4 +229,4 @@ external/
 logs/
 .smoke/
 results/*/betweenness_fo_shards/
-figures/
+/figures/
