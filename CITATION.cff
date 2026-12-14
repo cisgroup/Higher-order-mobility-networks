@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "Higher-order mobility networks"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Chen
+    orcid: "https://orcid.org/0009-0002-7537-8414"
+    affiliation: "Department of Civil and Environmental Engineering, Princeton University"
+  - family-names: Hackl
+    given-names: "Jürgen"
+    orcid: "https://orcid.org/0000-0002-8849-5751"
+    affiliation: "Department of Civil and Environmental Engineering, Princeton University"
+repository-code: "https://github.com/cisgroup/Higher-order-mobility-networks"
+license: MIT
+version: 0.1.0
+preferred-citation:
+  type: unpublished
+  title: "Complex Pathways in Urban Transportation Systems: Higher-Order Network Analysis of Mobility Patterns"
+  authors:
+    - family-names: Zhang
+      given-names: Chen
+    - family-names: Hackl
+      given-names: "Jürgen"
+  year: 2026
+  notes: "Manuscript submitted for publication."
